@@ -34,6 +34,12 @@
 
 <br>
 
+<!--- Aiia Logo --->
+<div id="header" align="center">
+    <img alt="Aiia" width="550" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-GLlj3-6xbCfhUR1TFpgh-gNQOVjcGdByIqZGC9FZhg&s">
+</div>
+<br>
+
 ### 🧭 Currently
 
 ```text
@@ -54,8 +60,16 @@
 
 | Certificate | Issuer | Date |
 |---|---|---|
-| Statistics Fundamentals | Corporate Finance Institute (CFI) | April 2026 |
-| Python 1 & 2 | Cisco Network Academy | 2025 & 2026 | 
+| Python Essentials 2 | Cisco | Jun 2026 |
+| Creating an Investment-Ready Agribusiness | atingi.org | Mar 2026 |
+| Climate Smart Agribusiness: Adaptation | atingi.org | May 2024 |
+| Business Model Canvas for Agribusiness | atingi.org | May 2024 |
+| Statistics Fundamentals | Corporate Finance Institute (CFI) | Apr 2026 |
+| Computer Hardware Basics | Cisco | Mar 2026 |
+| Introduction to Modern AI | — | Jun 2026 |
+| Operating Systems Basics | Cisco | Feb 2025 |
+| Statistics for Machine Learning | Great Learning | Sep 2024 |
+| Data Science and Machine Learning Fundamentals | Corporate Finance Institute (CFI) | Sep 2024 | 
 
 
 
