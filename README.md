@@ -12,8 +12,7 @@
 </p>
 
 <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand gif" aria-hidden="true" width="20"> Emerging Computer Science Luminary | Illuminating Possibilities with AI, AGI, and Big Data <br>
-🔬 Data Science, Python Virtuoso | Crafting Insights from Data <br>
-🚀 Empowering Teams, Inspiring Change | Merging Science with Imagination <br>
+🔬 Forward Deployed AI/ML Engineer
 🌱 Mark 'Nature' Chindudzi | "munhu munhu muvanhu" (UBUNTU)
 
 - **Africa University** "Investing in Africa's Future"
